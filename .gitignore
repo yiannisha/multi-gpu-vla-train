@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+open_coffee_machine/
+right_hand_coffee_machine.zip
+repomix-output.xml
+
+data/
+outputs/
+wandb/
+*.log

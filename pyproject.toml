@@ -1,0 +1,26 @@
+[project]
+name = "coffee-lerobot-finetune"
+version = "0.1.0"
+description = "LeRobot dataset conversion and pi0.5 multi-GPU finetuning setup for open_coffee_machine."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "lerobot[training,pi] @ git+https://github.com/huggingface/lerobot.git@9db9c35cb473afe3d9bf7b54fa5fd44576974f75",
+    "numpy>=2.0.0,<2.3.0",
+    "pillow>=10.0.0,<13.0.0",
+    "tqdm>=4.66.0,<5.0.0",
+]
+
+[project.scripts]
+coffee-convert = "coffee_lerobot.convert:main"
+coffee-inspect = "coffee_lerobot.inspect:main"
+coffee-validate = "coffee_lerobot.validate:main"
+
+[tool.uv]
+package = true
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
